@@ -1,0 +1,15 @@
+# Elixir
+/_build/
+/deps/
+/doc/
+/.elixir_ls/
+*.ez
+erl_crash.dump
+*.beam
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Mix
+mix.lock
